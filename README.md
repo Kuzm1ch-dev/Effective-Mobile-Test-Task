@@ -1,5 +1,5 @@
-# test-e-m
-
+# Effective Mobile Test Task
+Тестовое задание для Effective Mobile на позицию DevOps
 ## Запуск
 
 ```bash
